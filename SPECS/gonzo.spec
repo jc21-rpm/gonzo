@@ -14,7 +14,7 @@
 %endif
 
 Name:           gonzo
-Version:        0.4.3
+Version:        0.5.1
 Release:        1%{?dist}
 Summary:        Gonzo! The Go based TUI log analysis tool
 Group:          Applications/System
@@ -52,6 +52,9 @@ install -Dm0755 %{_builddir}/%{name}-%{version}/build/%{name} %{buildroot}%{_bin
 %{_bindir}/%{name}
 
 %changelog
+* Tue Dec 15 2026 Jamie Curnow <jc@jc21.com> 0.5.1-1
+- https://github.com/control-theory/gonzo/releases/tag/v0.5.1
+
 * Thu Jul 16 2026 Jamie Curnow <jc@jc21.com> 0.4.3-1
 - https://github.com/control-theory/gonzo/releases/tag/v0.4.3
 
